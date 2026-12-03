@@ -37,7 +37,7 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css?v=20261128a">
 <link rel="stylesheet" href="/css/style.css?v=20261128a">
-<link rel="stylesheet" href="/css/website-ban-hang.css?v=20261128a">
+<link rel="stylesheet" href="/css/website-ban-hang.css?v=20261203a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,6 +73,30 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tôi có phải trả tiền trước khi xem demo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Web100 làm demo trước, bạn xem và ưng ý mới đặt cọc 10%. Phần còn lại thanh toán khi bàn giao website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bao lâu thì có website bán hàng?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bạn có bản demo giao diện sau 1–2 ngày. Website hoàn thiện trong khoảng 5–10 ngày làm việc kể từ khi Web100 nhận đủ nội dung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Từ năm thứ hai phải trả những chi phí nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phí gia hạn hosting 450.000đ/năm và tên miền khoảng 250.000đ – 450.000đ/năm tuỳ đuôi tên miền. Tên miền do bạn trả cho nhà phân phối tên miền."
+          }
+        },
         {
           "@type": "Question",
           "name": "Website hỗ trợ những cổng thanh toán nào?",
@@ -159,7 +183,7 @@
 }
 </script>
 </head>
-<body>
+<body class="sh-page">
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-header">
@@ -286,32 +310,31 @@
     <div class="sh-hero__copy">
       <span class="eyebrow">
         Dịch vụ website bán hàng
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </span>
       <h1>Thiết kế website bán hàng, chốt đơn nhanh</h1>
-      <p class="section-desc">Giao diện tối ưu chuyển đổi, giỏ hàng và thanh toán mượt mà, để khách hàng chỉ mất vài giây từ xem sản phẩm đến đặt hàng.</p>
+      <p class="section-desc">Xem bản demo giao diện cho shop của bạn trong <strong>1–2 ngày</strong>. Ưng ý mới đặt cọc 10%. Giỏ hàng gọn, khách đặt hàng dễ dàng.</p>
 
-      <div class="sh-hero__actions">
-        <a class="btn btn-primary btn-lg" href="https://zalo.me/84964074043" target="_blank" rel="noopener">
-          Nhận tư vấn miễn phí
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline btn-lg" href="#quy-trinh">Xem quy trình làm việc</a>
+      <div class="modal sh-quick" data-track-area="form-hero">
+        <div class="modal__body">
+          <form class="modal__form" data-form-action="lp">
+            <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo của bạn" aria-label="Số điện thoại / Zalo của bạn" required>
+            <input type="hidden" name="loai_website" value="Bán hàng">
+            <button class="btn btn-primary" type="submit">Nhận demo miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="sh-quick__note">Web100 gọi lại trong vài giờ. Hoặc <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">nhắn Zalo ngay</a>.</p>
+        </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
       </div>
 
       <div class="sh-hero__trust">
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 7H6"/></svg>
-          Giỏ hàng &amp; thanh toán mượt mà
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-          Không giới hạn sản phẩm
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
-          Tốc độ tải trang vượt trội
-        </span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hơn 100 khách hàng trong năm 2026</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Không giới hạn sản phẩm</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hỗ trợ trọn đời miễn phí</span>
       </div>
     </div>
 
@@ -321,24 +344,13 @@
           <source src="/images/dich-vu/shopping-demo.mp4" type="video/mp4">
         </video>
       </div>
-
       <div class="sh-hero__float sh-hero__float--a">
-        <span class="sh-hero__float-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 7H6"/></svg>
-        </span>
-        <div>
-          <strong>+80%</strong>
-          <span>Tỷ lệ chốt đơn</span>
-        </div>
+        <span class="sh-hero__float-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><strong>1–2 ngày</strong><span>Có bản demo để xem</span></div>
       </div>
       <div class="sh-hero__float sh-hero__float--b">
-        <span class="sh-hero__float-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-        </span>
-        <div>
-          <strong>&lt;3 bước</strong>
-          <span>Thanh toán nhanh</span>
-        </div>
+        <span class="sh-hero__float-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><strong>Ưng ý mới cọc</strong><span>Chỉ 10% sau khi xem demo</span></div>
       </div>
     </div>
   </div>
@@ -419,45 +431,57 @@
     </div>
 
     <div class="service-slide reveal">
-      <div class="service-visual sv-market">
-        <div class="svc-frame">
-          <div class="svc-frame__bar"><span></span><span></span><span></span></div>
-          <div class="svc-frame__body">
-            <div class="svc-navbar">
-              <span class="svc-navbar__brand"><span class="svc-dot"></span><span class="svc-line"></span></span>
-              <span class="svc-navbar__links"><span></span><span></span><span></span></span>
-            </div>
-            <span class="svc-pill" style="width:34%"></span>
-            <div class="svc-grid">
-              <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-              <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-              <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-            </div>
-          </div>
-        </div>
+      <div class="sh-devices">
+        <img class="sh-photo sh-devices__desktop" src="/images/khach-hang/dolphinhouse-desktop.webp" alt="Giao diện máy tính của website bán hàng gia dụng Dolphin House do Web100 thiết kế" width="1520" height="824" loading="lazy">
+        <img class="sh-devices__mobile" src="/images/khach-hang/dolphinhouse-mobile.webp" alt="Giao diện điện thoại của website Dolphin House" width="400" height="1028" loading="lazy">
       </div>
       <div class="service-copy">
         <h3>Lưới sản phẩm trực quan, dễ tìm dễ mua</h3>
         <p>Danh mục rõ ràng, bộ lọc thông minh và <a href="/blog/kinh-nghiem-seo-website/toi-uu-hinh-anh-tang-toc-do-tai-trang-mobile/">hình ảnh sản phẩm sắc nét</a>, khách hàng tìm đúng thứ họ cần chỉ trong vài giây.</p>
+        <a class="text-link" href="/khach-hang/dolphinhouse/">Xem dự án Dolphin House <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
 
     <div class="service-slide service-slide--reverse reveal">
-      <div class="service-visual sv-ads">
-        <div class="svc-adcard">
-          <span class="svc-adcard__badge">Khuyến mãi</span>
-          <span class="svc-block svc-adcard__thumb">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg>
-          </span>
-          <span class="svc-line" style="width:70%"></span>
-          <span class="svc-line" style="width:45%"></span>
-          <span class="svc-pill svc-adcard__cta"></span>
-        </div>
+      <div class="service-visual">
+        <img class="sh-cover" src="/images/website-ban-hang/mua-hang.webp" alt="Khách cầm thẻ và đặt hàng online trên điện thoại" width="911" height="683" loading="lazy">
       </div>
       <div class="service-copy">
         <h3>Khuyến mãi nổi bật, thúc đẩy quyết định mua</h3>
         <p>Banner ưu đãi, giá sốc và các chương trình giới hạn thời gian, tối ưu cho từng chiến dịch khuyến mãi theo mùa.</p>
+        <button class="btn btn-primary" type="button" data-open-modal="sh-popup">Tư vấn cho shop của tôi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ DỰ ÁN THẬT ============================ -->
+<section class="sh-projects" id="du-an">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Dự án thật <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h2>Website bán hàng Web100 đã làm</h2>
+        <p class="section-desc">Ảnh chụp từ website của khách hàng. Bấm vào để xem chi tiết từng dự án.</p>
+      </div>
+    </div>
+    <div class="sh-projects__grid">
+      <a class="sh-project reveal" href="/khach-hang/dolphinhouse/">
+        <img src="/images/khach-hang/dolphinhouse-desktop.webp" alt="Giao diện website Dolphin House" width="1520" height="824" loading="lazy">
+        <span class="sh-project__body"><strong>Dolphin House</strong><span>Đồ gia dụng, Hà Nội</span></span>
+      </a>
+      <a class="sh-project reveal" href="/khach-hang/kyucraft/">
+        <img src="/images/khach-hang/kyucraft-desktop.webp" alt="Giao diện website Kyucraft" width="1316" height="713" loading="lazy">
+        <span class="sh-project__body"><strong>Kyucraft</strong><span>Thiệp 3D thủ công, bán sỉ</span></span>
+      </a>
+      <a class="sh-project reveal" href="/khach-hang/velorakr/">
+        <img src="/images/khach-hang/velorakr-desktop.webp" alt="Giao diện website Velora Jewelry" width="1316" height="713" loading="lazy">
+        <span class="sh-project__body"><strong>Velora Jewelry</strong><span>Trang sức hiệu, Hàn Quốc</span></span>
+      </a>
+    </div>
+    <div class="sh-cta-row">
+      <button class="btn btn-primary btn-lg" type="button" data-open-modal="sh-popup">Tôi muốn website như vậy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a class="btn btn-outline btn-lg" href="/khach-hang/">Xem tất cả khách hàng</a>
     </div>
   </div>
 </section>
@@ -608,6 +632,33 @@
     </div>
 
     <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
+          <span>Tôi có phải trả tiền trước khi xem demo không?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Không. Web100 làm demo trước, bạn xem và ưng ý mới đặt cọc 10%. Phần còn lại thanh toán khi bàn giao website.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
+          <span>Bao lâu thì có website bán hàng?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Bạn có bản demo giao diện sau 1–2 ngày. Website hoàn thiện trong khoảng 5–10 ngày làm việc kể từ khi Web100 nhận đủ nội dung.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
+          <span>Từ năm thứ hai phải trả những chi phí nào?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Phí gia hạn hosting 450.000đ/năm và tên miền khoảng 250.000đ – 450.000đ/năm tuỳ đuôi tên miền. Tên miền do bạn trả cho nhà phân phối tên miền.</p>
+        </div>
+      </div>
       <div class="faq-item reveal">
         <button class="faq-trigger" aria-expanded="false">
           <span>Website hỗ trợ những cổng thanh toán nào?</span>
@@ -792,6 +843,44 @@
   <a class="contact-float__btn contact-float__zalo" href="https://zalo.me/84964074043" target="_blank" rel="noopener" aria-label="Chat qua Zalo">
   </a>
 </div>
+
+<div class="modal-overlay" id="sh-popup" hidden>
+  <div class="modal sh-form sh-form--popup" role="dialog" aria-modal="true" aria-labelledby="sh-popup-title" data-track-area="form-popup">
+    <button class="modal__close" type="button" data-close-modal aria-label="Đóng">&times;</button>
+    <div class="modal__body">
+      <p class="modal__title" id="sh-popup-title">Đăng ký nhận demo miễn phí</p>
+      <p>Web100 gọi lại trong vài giờ. Ưng demo mới đặt cọc.</p>
+      <form class="modal__form" data-form-action="lp">
+            <label>
+              <span>Số điện thoại / Zalo <b>*</b></span>
+              <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="VD: 0905 123 456" required>
+            </label>
+            <label>
+              <span>Tên của bạn <em>(không bắt buộc)</em></span>
+              <input type="text" name="hoten" autocomplete="name" placeholder="VD: Anh Minh">
+            </label>
+            <label>
+              <span>Bạn bán sản phẩm gì? <em>(không bắt buộc)</em></span>
+              <input type="text" name="nganh" autocomplete="off" placeholder="VD: mỹ phẩm, đồ gia dụng, thời trang...">
+            </label>
+            <input type="hidden" name="loai_website" value="Bán hàng">
+            <button class="btn btn-primary btn-lg" type="submit">Nhận demo miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p class="sh-form__privacy">Chỉ dùng để liên hệ tư vấn, không spam. <a href="/chinh-sach-bao-mat-thong-tin/">Chính sách bảo mật</a></p>
+      </form>
+    </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
+  </div>
+</div>
+
+<nav class="sh-bar" data-track-area="sticky-bar" aria-label="Liên hệ nhanh">
+  <a class="sh-bar__item" href="tel:+84964074043"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span>Gọi</span></a>
+  <a class="sh-bar__item" href="https://zalo.me/84964074043" target="_blank" rel="noopener"><img src="/images/zalo.webp" alt="" width="20" height="20"><span>Zalo</span></a>
+  <button class="sh-bar__cta" type="button" data-open-modal="sh-popup">Nhận demo miễn phí</button>
+</nav>
 
 <script src="/js/main.js?v=20261128a"></script>
 </body>

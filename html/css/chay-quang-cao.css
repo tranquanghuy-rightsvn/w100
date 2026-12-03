@@ -3,7 +3,8 @@
    Dùng chung biến màu/khoảng cách/thành phần (container, btn, eyebrow,
    section-head, faq, cta-band, process...) đã khai báo trong css/style.css —
    file này chỉ chứa CSS riêng cho hero, dải nền tảng, bảng so sánh, lưới
-   lợi ích và dải số liệu của trang.
+   lợi ích, số liệu, website
+   khách hàng và form đăng ký của trang (tiền tố qc- để trình chặn quảng cáo không ẩn nhầm).
    ========================================================================== */
 
 /* ------------------------------ Hero ------------------------------ */
@@ -44,57 +45,8 @@
 
 .ads-hero__visual { position: relative; }
 
-/* -- mockup bảng điều khiển quảng cáo -- */
-.ads-hero__frame {
-  position: relative;
-  aspect-ratio: 4 / 3.4;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  background: linear-gradient(160deg, #0b0f14 0%, #0e2a24 60%, #078c46 160%);
-}
-.ads-mock { position: absolute; inset: 0; padding: 22px; display: flex; flex-direction: column; gap: 16px; }
-
-.ads-mock__tabs { display: flex; gap: 8px; }
-.ads-mock__tab {
-  font-size: 11.5px; font-weight: 700; color: rgba(255, 255, 255, 0.55);
-  background: rgba(255, 255, 255, 0.08); border-radius: 999px; padding: 7px 13px;
-}
-.ads-mock__tab--active { background: #fff; color: var(--ink); }
-
-.ads-mock__stat-row { display: flex; gap: 10px; }
-.ads-mock__stat {
-  flex: 1; background: rgba(255, 255, 255, 0.08); border-radius: 12px;
-  padding: 10px 12px; display: flex; flex-direction: column; gap: 4px;
-}
-.ads-mock__stat span { font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px; color: rgba(255, 255, 255, 0.55); text-transform: uppercase; }
-.ads-mock__stat strong { font-size: 18px; font-weight: 800; color: #fff; }
-.ads-mock__stat strong.up { color: #6fe6a8; }
-.ads-mock__stat strong.down { color: #6fe6a8; }
-
-.ads-mock__chart { width: 100%; height: 34%; }
-
-.ads-mock__row { display: flex; gap: 12px; flex: 1; align-items: stretch; }
-.ads-mock__adcard {
-  flex: 1; background: rgba(255, 255, 255, 0.94); border-radius: 12px;
-  padding: 12px; display: flex; flex-direction: column; gap: 8px;
-}
-.ads-mock__adcard-badge {
-  align-self: flex-start; font-size: 9.5px; font-weight: 800; letter-spacing: 0.4px;
-  color: var(--green-deep); background: var(--green-tint); border-radius: 6px; padding: 3px 7px;
-}
-.ads-mock__adcard-thumb { height: 44px; border-radius: 8px; background: linear-gradient(160deg, #e7fbf0 0%, #cdf3de 100%); }
-.ads-mock__adcard-line { display: block; height: 7px; border-radius: 4px; background: var(--line); }
-
-.ads-mock__budget {
-  flex: 1; background: rgba(255, 255, 255, 0.08); border-radius: 12px;
-  padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 10px;
-}
-.ads-mock__budget-label { font-size: 11px; font-weight: 700; color: rgba(255, 255, 255, 0.6); }
-.ads-mock__budget-bar { display: block; height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.15); overflow: hidden; }
-.ads-mock__budget-bar i { display: block; height: 100%; border-radius: 999px; background: var(--green); }
-.ads-mock__budget-value { font-size: 12px; font-weight: 700; color: #fff; }
-
+.qc-photo { border-radius: var(--radius); box-shadow: var(--shadow); }
+.qc-hero__photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .ads-hero__float {
   position: absolute;
   display: flex; align-items: center; gap: 10px;
@@ -195,6 +147,53 @@
 .ads-benefit-card h3 { font-size: 16.5px; margin-bottom: 8px; }
 .ads-benefit-card p { font-size: 13.5px; color: var(--muted); }
 
+/* ------------------------------ Dự án thật ------------------------------ */
+.qc-projects { padding: 96px 0; background: var(--bg-alt); }
+.qc-projects__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.qc-project {
+  display: block; overflow: hidden; background: #fff;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.qc-project:hover { box-shadow: var(--shadow); border-color: var(--green); }
+.qc-project img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
+.qc-project__body { display: block; padding: 16px 20px; }
+.qc-project__body strong { display: block; color: var(--ink); font-size: 16px; }
+.qc-project__body span { display: block; font-size: 13.5px; color: var(--muted); }
+.qc-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px; }
+
+/* ------------------------------ Form đăng ký ------------------------------ */
+/* .modal để main.js tìm được .modal__done; form nằm trong trang thì bỏ kiểu popup. */
+.modal.qc-quick { max-height: none; overflow: visible; transform: none; }
+.modal.qc-quick { max-width: 520px; margin-top: 28px; padding: 0; background: none; box-shadow: none; border-radius: 0; }
+.qc-quick .modal__form {
+  flex-direction: row; flex-wrap: wrap; gap: 8px; padding: 8px;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
+}
+.qc-quick .modal__form input[type="tel"] { flex: 1 1 200px; min-width: 0; font-size: 16px; }
+.qc-quick .modal__form .btn { width: auto; margin: 0; flex: 0 0 auto; height: 52px; padding: 0 22px; }
+.qc-quick .modal__form .form-error { order: 5; flex-basis: 100%; }
+.modal.qc-quick .qc-quick__note { margin: 10px 4px 0; font-size: 13px; }
+.qc-quick__note a, .modal__done a { color: var(--green-deep); font-weight: 800; text-decoration: underline; }
+.qc-quick .modal__done { padding: 20px; background: #fff; border: 1px solid var(--green); border-radius: 18px; }
+.qc-quick .modal__done p { margin: 0; }
+.modal.qc-form p.modal__title { color: var(--ink); font-weight: 800; line-height: 1.3; margin-bottom: 8px; }
+.modal.qc-form p { margin-bottom: 18px; }
+.qc-form .modal__form label > span { display: block; }
+.qc-form .modal__form b { color: #d92d20; }
+.qc-form .modal__form em { font-style: normal; font-weight: 500; color: var(--muted); }
+.qc-form .modal__form select {
+  font: inherit; width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--bg-alt); color: var(--ink);
+}
+.qc-form .modal__form select:focus { outline: none; border-color: var(--green); background: #fff; }
+.modal.qc-form .qc-form__privacy { margin: 0; text-align: center; font-size: 12.5px; }
+.qc-form__privacy a { text-decoration: underline; }
+.modal.qc-form--popup { padding: 28px; }
+.qc-form--popup .modal__form { gap: 11px; }
+
+
+.qc-bar { display: none; }
+
 /* ------------------------------ Dải số liệu ------------------------------ */
 .ads-stats {
   padding: 64px 0;
@@ -215,7 +214,8 @@
 
 @media (max-width: 900px) {
   .ads-hero .container { grid-template-columns: 1fr; gap: 64px; }
-  .ads-hero__visual { max-width: 440px; margin: 0 auto; }
+  .ads-hero__visual { width: 100%; max-width: 440px; margin: 0 auto; }
+  .qc-projects__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ads-platforms__inner { justify-content: center; text-align: center; }
   .ads-compare__grid { grid-template-columns: 1fr; }
   .ads-benefit-grid { grid-template-columns: repeat(2, 1fr); }
@@ -223,10 +223,25 @@
 }
 
 @media (max-width: 700px) {
+  .qc-projects { padding: 64px 0; }
+  .qc-projects__grid { grid-template-columns: 1fr; }
+  .qc-cta-row .btn { width: 100%; }
+  .qc-quick .modal__form input[type="tel"] { flex-basis: 100%; }
+  .qc-quick .modal__form .btn { width: 100%; }
+  .qc-page { padding-bottom: 68px; }
+  .qc-page .contact-float { display: none; }
+  .qc-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+    display: grid; grid-template-columns: 1fr 1fr 2.2fr; gap: 8px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #fff; border-top: 1px solid var(--line);
+  }
+  .qc-bar__item, .qc-bar__cta { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 12px; }
+  .qc-bar__item { flex-direction: column; gap: 2px; font-size: 11.5px; font-weight: 700; background: var(--bg-alt); color: var(--ink); }
+  .qc-bar__item svg { width: 20px; height: 20px; color: var(--green-dark); }
+  .qc-bar__cta { border: 0; font-size: 14.5px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-deep) 100%); }
   .ads-hero { padding: 40px 0 72px; }
   .ads-hero__copy h1 { font-size: 28px; }
-  .ads-mock__stat-row { flex-wrap: wrap; }
-  .ads-mock__row { flex-direction: column; }
   .ads-hero__float { padding: 10px 12px; gap: 8px; }
   .ads-hero__float strong { font-size: 13.5px; }
   .ads-hero__float--a { top: -14px; right: -10px; }

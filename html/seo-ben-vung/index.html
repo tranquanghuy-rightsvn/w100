@@ -37,7 +37,7 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css?v=20261128a">
 <link rel="stylesheet" href="/css/style.css?v=20261128a">
-<link rel="stylesheet" href="/css/seo-ben-vung.css?v=20261128a">
+<link rel="stylesheet" href="/css/seo-ben-vung.css?v=20261203a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,6 +73,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Muốn được audit SEO miễn phí thì tôi cần gửi gì?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bạn chỉ cần để lại số điện thoại hoặc Zalo, kèm link website nếu tiện. Web100 xem qua website rồi gọi lại trao đổi. Quyền truy cập website và Google Search Console chỉ cần khi bắt đầu triển khai."
+          }
+        },
         {
           "@type": "Question",
           "name": "SEO bền vững khác gì so với SEO thông thường?",
@@ -159,7 +167,7 @@
 }
 </script>
 </head>
-<body>
+<body class="seo-page">
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-header">
@@ -291,12 +299,20 @@
       <h1>Dịch vụ SEO bền vững, lên top Google tự nhiên, dài lâu</h1>
       <p class="section-desc">Không tiểu xảo, không rủi ro bị phạt thuật toán. Chúng tôi tối ưu kỹ thuật, nội dung và liên kết đúng chuẩn Google để website của bạn lên top và ở lại top.</p>
 
-      <div class="seo-hero__actions">
-        <a class="btn btn-primary btn-lg" href="https://zalo.me/84964074043" target="_blank" rel="noopener">
-          Nhận audit SEO miễn phí
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline btn-lg" href="#quy-trinh">Xem quy trình làm việc</a>
+      <div class="modal seo-quick" data-track-area="form-hero">
+        <div class="modal__body">
+          <form class="modal__form" data-form-action="lp">
+            <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo của bạn" aria-label="Số điện thoại / Zalo của bạn" required>
+            <input type="hidden" name="goi_dich_vu" value="SEO bền vững">
+            <button class="btn btn-primary" type="submit">Nhận audit SEO miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="seo-quick__note">Web100 xem website của bạn rồi gọi lại. Hoặc <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">nhắn Zalo ngay</a>.</p>
+        </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
       </div>
 
       <div class="seo-hero__trust">
@@ -316,21 +332,15 @@
     </div>
 
     <div class="seo-hero__visual">
-      <div class="service-visual sv-seo seo-hero__frame">
-        <svg class="svc-chart" viewBox="0 0 240 140" preserveAspectRatio="none" aria-hidden="true">
-          <polyline points="0,118 40,100 80,108 120,66 160,48 200,28 240,10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="240" cy="10" r="5" fill="#fff"/>
-        </svg>
-        <span class="svc-chart-badge">Traffic tăng trưởng 12 tháng</span>
-      </div>
+      <img class="seo-photo seo-hero__photo" src="/images/seo-ben-vung/hero.webp" alt="Máy tính xách tay hiển thị báo cáo số liệu truy cập website" width="911" height="683" fetchpriority="high">
 
       <div class="seo-hero__float seo-hero__float--a">
         <span class="seo-hero__float-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4Z"/><path d="M7 5H4a1 1 0 0 0-1 1v1a4 4 0 0 0 4 4M17 5h3a1 1 0 0 1 1 1v1a4 4 0 0 1-4 4"/></svg>
         </span>
         <div>
-          <strong>Top 1–3</strong>
-          <span>Từ khóa mục tiêu</span>
+          <strong>Top 1</strong>
+          <span>“báo giá nhà tre”, 11/2026</span>
         </div>
       </div>
       <div class="seo-hero__float seo-hero__float--b">
@@ -338,8 +348,8 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </span>
         <div>
-          <strong>+150%</strong>
-          <span>Organic traffic</span>
+          <strong>Audit miễn phí</strong>
+          <span>Xem lỗi trước khi làm</span>
         </div>
       </div>
     </div>
@@ -414,6 +424,37 @@
           </li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ KẾT QUẢ THẬT ============================ -->
+<section class="seo-projects" id="du-an">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Kết quả thật <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h2>Website khách hàng đang có thứ hạng trên Google</h2>
+        <p class="section-desc">Thứ hạng ghi nhận trong tháng 11/2026 và có thể thay đổi theo thời gian.</p>
+      </div>
+    </div>
+    <div class="seo-projects__grid">
+      <a class="seo-project reveal" href="/khach-hang/tretruc/">
+        <img src="/images/khach-hang/tretruc-desktop.webp" alt="Giao diện website tretruc.com.vn" width="1520" height="824" loading="lazy">
+        <span class="seo-project__body"><b>Top 1</b><strong>Từ khóa “báo giá nhà tre”</strong><span>tretruc.com.vn</span></span>
+      </a>
+      <a class="seo-project reveal" href="https://ngocthinh-jewelry.vn/" target="_blank" rel="noopener">
+        <img src="/images/seo-ben-vung/ngocthinh-jewelry.webp" alt="Giao diện website ngocthinh-jewelry.vn" width="1300" height="713" loading="lazy">
+        <span class="seo-project__body"><b>Top 2–3</b><strong>Từ khóa “tiệm vàng Đà Nẵng”</strong><span>ngocthinh-jewelry.vn</span></span>
+      </a>
+      <a class="seo-project reveal" href="https://xevipnoibai.com/" target="_blank" rel="noopener">
+        <img src="/images/seo-ben-vung/xevipnoibai.webp" alt="Giao diện website xevipnoibai.com" width="1310" height="713" loading="lazy">
+        <span class="seo-project__body"><b>Top 6</b><strong>Từ khóa “Taxi Nội Bài”</strong><span>xevipnoibai.com</span></span>
+      </a>
+    </div>
+    <div class="seo-cta-row">
+      <button class="btn btn-primary btn-lg" type="button" data-open-modal="seo-popup">Audit website của tôi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a class="btn btn-outline btn-lg" href="/khach-hang/">Xem tất cả khách hàng</a>
     </div>
   </div>
 </section>
@@ -627,6 +668,15 @@
     <div class="faq-list">
       <div class="faq-item reveal">
         <button class="faq-trigger" aria-expanded="false">
+          <span>Muốn được audit SEO miễn phí thì tôi cần gửi gì?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Bạn chỉ cần để lại số điện thoại hoặc Zalo, kèm link website nếu tiện. Web100 xem qua website rồi gọi lại trao đổi. Quyền truy cập website và Google Search Console chỉ cần khi bắt đầu triển khai.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
           <span>SEO bền vững khác gì so với SEO thông thường?</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
         </button>
@@ -809,6 +859,44 @@
   <a class="contact-float__btn contact-float__zalo" href="https://zalo.me/84964074043" target="_blank" rel="noopener" aria-label="Chat qua Zalo">
   </a>
 </div>
+
+<div class="modal-overlay" id="seo-popup" hidden>
+  <div class="modal seo-form seo-form--popup" role="dialog" aria-modal="true" aria-labelledby="seo-popup-title" data-track-area="form-popup">
+    <button class="modal__close" type="button" data-close-modal aria-label="Đóng">&times;</button>
+    <div class="modal__body">
+      <p class="modal__title" id="seo-popup-title">Nhận audit SEO miễn phí</p>
+      <p>Web100 xem website của bạn rồi gọi lại trong vài giờ.</p>
+      <form class="modal__form" data-form-action="lp">
+            <label>
+              <span>Số điện thoại / Zalo <b>*</b></span>
+              <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="VD: 0905 123 456" required>
+            </label>
+            <label>
+              <span>Tên của bạn <em>(không bắt buộc)</em></span>
+              <input type="text" name="hoten" autocomplete="name" placeholder="VD: Anh Minh">
+            </label>
+            <label>
+              <span>Link website của bạn <em>(không bắt buộc)</em></span>
+              <input type="text" name="mota" inputmode="url" autocomplete="url" placeholder="VD: tencongty.vn">
+            </label>
+            <input type="hidden" name="goi_dich_vu" value="SEO bền vững">
+            <button class="btn btn-primary btn-lg" type="submit">Nhận audit miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p class="seo-form__privacy">Chỉ dùng để liên hệ tư vấn, không spam. <a href="/chinh-sach-bao-mat-thong-tin/">Chính sách bảo mật</a></p>
+      </form>
+    </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
+  </div>
+</div>
+
+<nav class="seo-bar" data-track-area="sticky-bar" aria-label="Liên hệ nhanh">
+  <a class="seo-bar__item" href="tel:+84964074043"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span>Gọi</span></a>
+  <a class="seo-bar__item" href="https://zalo.me/84964074043" target="_blank" rel="noopener"><img src="/images/zalo.webp" alt="" width="20" height="20"><span>Zalo</span></a>
+  <button class="seo-bar__cta" type="button" data-open-modal="seo-popup">Nhận audit miễn phí</button>
+</nav>
 
 <script src="/js/main.js?v=20261128a"></script>
 </body>

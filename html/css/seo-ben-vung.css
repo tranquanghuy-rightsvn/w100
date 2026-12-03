@@ -2,8 +2,8 @@
    seo-ben-vung.css — trang dịch vụ "SEO bền vững" (html/seo-ben-vung/index.html).
    Dùng chung biến màu/khoảng cách/thành phần (container, btn, eyebrow,
    section-head, faq, cta-band, process...) đã khai báo trong css/style.css —
-   file này chỉ chứa CSS riêng cho hero, bảng so sánh, lưới lợi ích và dải
-   số liệu của trang.
+   file này chỉ chứa CSS riêng cho hero, bảng so sánh, lưới lợi ích, số liệu,
+   kết quả thật và form đăng ký của trang.
    ========================================================================== */
 
 /* ------------------------------ Hero ------------------------------ */
@@ -44,6 +44,8 @@
 
 .seo-hero__visual { position: relative; }
 .seo-hero__frame { aspect-ratio: 4 / 3.4; }
+.seo-photo { border-radius: var(--radius); box-shadow: var(--shadow); }
+.seo-hero__photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .seo-hero__float {
   position: absolute;
   display: flex; align-items: center; gap: 10px;
@@ -131,6 +133,54 @@
 .seo-benefit-card h3 { font-size: 16.5px; margin-bottom: 8px; }
 .seo-benefit-card p { font-size: 13.5px; color: var(--muted); }
 
+/* ------------------------------ Dự án thật ------------------------------ */
+.seo-projects { padding: 96px 0; background: var(--bg-alt); }
+.seo-projects__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.seo-project {
+  display: block; overflow: hidden; background: #fff;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.seo-project:hover { box-shadow: var(--shadow); border-color: var(--green); }
+.seo-project img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
+.seo-project__body { display: block; padding: 16px 20px; }
+.seo-project__body b { display: inline-block; margin-bottom: 8px; padding: 4px 12px; border-radius: 999px; background: var(--green-tint); color: var(--green-deep); font-size: 14px; font-weight: 800; }
+.seo-project__body strong { display: block; color: var(--ink); font-size: 16px; }
+.seo-project__body span { display: block; font-size: 13.5px; color: var(--muted); }
+.seo-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px; }
+
+/* ------------------------------ Form đăng ký ------------------------------ */
+/* .modal để main.js tìm được .modal__done; form nằm trong trang thì bỏ kiểu popup. */
+.modal.seo-quick { max-height: none; overflow: visible; transform: none; }
+.modal.seo-quick { max-width: 520px; margin-top: 28px; padding: 0; background: none; box-shadow: none; border-radius: 0; }
+.seo-quick .modal__form {
+  flex-direction: row; flex-wrap: wrap; gap: 8px; padding: 8px;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
+}
+.seo-quick .modal__form input[type="tel"] { flex: 1 1 200px; min-width: 0; font-size: 16px; }
+.seo-quick .modal__form .btn { width: auto; margin: 0; flex: 0 0 auto; height: 52px; padding: 0 22px; }
+.seo-quick .modal__form .form-error { order: 5; flex-basis: 100%; }
+.modal.seo-quick .seo-quick__note { margin: 10px 4px 0; font-size: 13px; }
+.seo-quick__note a, .modal__done a { color: var(--green-deep); font-weight: 800; text-decoration: underline; }
+.seo-quick .modal__done { padding: 20px; background: #fff; border: 1px solid var(--green); border-radius: 18px; }
+.seo-quick .modal__done p { margin: 0; }
+.modal.seo-form p.modal__title { color: var(--ink); font-weight: 800; line-height: 1.3; margin-bottom: 8px; }
+.modal.seo-form p { margin-bottom: 18px; }
+.seo-form .modal__form label > span { display: block; }
+.seo-form .modal__form b { color: #d92d20; }
+.seo-form .modal__form em { font-style: normal; font-weight: 500; color: var(--muted); }
+.seo-form .modal__form select {
+  font: inherit; width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--bg-alt); color: var(--ink);
+}
+.seo-form .modal__form select:focus { outline: none; border-color: var(--green); background: #fff; }
+.modal.seo-form .seo-form__privacy { margin: 0; text-align: center; font-size: 12.5px; }
+.seo-form__privacy a { text-decoration: underline; }
+.modal.seo-form--popup { padding: 28px; }
+.seo-form--popup .modal__form { gap: 11px; }
+
+
+.seo-bar { display: none; }
+
 /* ------------------------------ Dải số liệu ------------------------------ */
 .seo-stats {
   padding: 64px 0;
@@ -151,13 +201,31 @@
 
 @media (max-width: 900px) {
   .seo-hero .container { grid-template-columns: 1fr; gap: 64px; }
-  .seo-hero__visual { max-width: 440px; margin: 0 auto; }
+  .seo-hero__visual { width: 100%; max-width: 440px; margin: 0 auto; }
+  .seo-projects__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seo-compare__grid { grid-template-columns: 1fr; }
   .seo-benefit-grid { grid-template-columns: repeat(2, 1fr); }
   .seo-stats__grid { grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
 }
 
 @media (max-width: 700px) {
+  .seo-projects { padding: 64px 0; }
+  .seo-projects__grid { grid-template-columns: 1fr; }
+  .seo-cta-row .btn { width: 100%; }
+  .seo-quick .modal__form input[type="tel"] { flex-basis: 100%; }
+  .seo-quick .modal__form .btn { width: 100%; }
+  .seo-page { padding-bottom: 68px; }
+  .seo-page .contact-float { display: none; }
+  .seo-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+    display: grid; grid-template-columns: 1fr 1fr 2.2fr; gap: 8px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #fff; border-top: 1px solid var(--line);
+  }
+  .seo-bar__item, .seo-bar__cta { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 12px; }
+  .seo-bar__item { flex-direction: column; gap: 2px; font-size: 11.5px; font-weight: 700; background: var(--bg-alt); color: var(--ink); }
+  .seo-bar__item svg { width: 20px; height: 20px; color: var(--green-dark); }
+  .seo-bar__cta { border: 0; font-size: 14.5px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-deep) 100%); }
   .seo-hero { padding: 40px 0 72px; }
   .seo-hero__copy h1 { font-size: 28px; }
   .seo-hero__float { padding: 10px 12px; gap: 8px; }
