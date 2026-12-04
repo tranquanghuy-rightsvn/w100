@@ -140,7 +140,7 @@
   display: block; overflow: hidden; background: #fff;
   border: 1px solid var(--line); border-radius: var(--radius);
 }
-.seo-project:hover { box-shadow: var(--shadow); border-color: var(--green); }
+a.seo-project:hover { box-shadow: var(--shadow); border-color: var(--green); }
 .seo-project img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
 .seo-project__body { display: block; padding: 16px 20px; }
 .seo-project__body b { display: inline-block; margin-bottom: 8px; padding: 4px 12px; border-radius: 999px; background: var(--green-tint); color: var(--green-deep); font-size: 14px; font-weight: 800; }
