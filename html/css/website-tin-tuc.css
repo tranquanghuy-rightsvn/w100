@@ -3,7 +3,7 @@
    (html/website-tin-tuc/index.html). Dùng chung biến màu/khoảng cách/thành
    phần (container, btn, eyebrow, section-head, service-slide, process, faq,
    cta-band...) đã khai báo trong css/style.css — file này chỉ chứa CSS
-   riêng cho hero, lưới tính năng và dải số liệu của trang.
+   riêng cho hero, lưới tính năng, số liệu, dự án và form đăng ký của trang.
    ========================================================================== */
 
 /* ------------------------------ Hero ------------------------------ */
@@ -98,6 +98,65 @@
 .wtt-showcase .service-slide { padding: 6px 0; gap: 64px; }
 .wtt-showcase .service-slide + .service-slide { margin-top: 72px; }
 
+.wtt-photo { border-radius: var(--radius); box-shadow: var(--shadow); }
+.wtt-hero__photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.wtt-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.wtt-showcase .service-copy .text-link { display: inline-flex; align-items: center; gap: 6px; }
+.wtt-devices { position: relative; padding: 0 0 44px 0; }
+.wtt-devices__desktop { width: 92%; height: auto; border: 1px solid var(--line); }
+.wtt-devices__mobile {
+  position: absolute; right: 0; bottom: 0;
+  width: 25%; height: auto; aspect-ratio: 9 / 18; object-fit: cover; object-position: top;
+  border: 5px solid var(--ink); border-radius: 22px; box-shadow: var(--shadow); background: #fff;
+}
+
+/* ------------------------------ Dự án thật ------------------------------ */
+.wtt-projects { padding: 96px 0; background: var(--bg-alt); }
+.wtt-projects__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.wtt-project {
+  display: block; overflow: hidden; background: #fff;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.wtt-project:hover { box-shadow: var(--shadow); border-color: var(--green); }
+.wtt-project img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
+.wtt-project__body { display: block; padding: 16px 20px; }
+.wtt-project__body strong { display: block; color: var(--ink); font-size: 16px; }
+.wtt-project__body span { display: block; font-size: 13.5px; color: var(--muted); }
+.wtt-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px; }
+
+/* ------------------------------ Form đăng ký ------------------------------ */
+/* .modal để main.js tìm được .modal__done; form nằm trong trang thì bỏ kiểu popup. */
+.modal.wtt-quick { max-height: none; overflow: visible; transform: none; }
+.modal.wtt-quick { max-width: 520px; margin-top: 28px; padding: 0; background: none; box-shadow: none; border-radius: 0; }
+.wtt-quick .modal__form {
+  flex-direction: row; flex-wrap: wrap; gap: 8px; padding: 8px;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
+}
+.wtt-quick .modal__form input[type="tel"] { flex: 1 1 200px; min-width: 0; font-size: 16px; }
+.wtt-quick .modal__form .btn { width: auto; margin: 0; flex: 0 0 auto; height: 52px; padding: 0 22px; }
+.wtt-quick .modal__form .form-error { order: 5; flex-basis: 100%; }
+.modal.wtt-quick .wtt-quick__note { margin: 10px 4px 0; font-size: 13px; }
+.wtt-quick__note a, .modal__done a { color: var(--green-deep); font-weight: 800; text-decoration: underline; }
+.wtt-quick .modal__done { padding: 20px; background: #fff; border: 1px solid var(--green); border-radius: 18px; }
+.wtt-quick .modal__done p { margin: 0; }
+.modal.wtt-form p.modal__title { color: var(--ink); font-weight: 800; line-height: 1.3; margin-bottom: 8px; }
+.modal.wtt-form p { margin-bottom: 18px; }
+.wtt-form .modal__form label > span { display: block; }
+.wtt-form .modal__form b { color: #d92d20; }
+.wtt-form .modal__form em { font-style: normal; font-weight: 500; color: var(--muted); }
+.wtt-form .modal__form select {
+  font: inherit; width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--bg-alt); color: var(--ink);
+}
+.wtt-form .modal__form select:focus { outline: none; border-color: var(--green); background: #fff; }
+.modal.wtt-form .wtt-form__privacy { margin: 0; text-align: center; font-size: 12.5px; }
+.wtt-form__privacy a { text-decoration: underline; }
+.modal.wtt-form--popup { padding: 28px; }
+.wtt-form--popup .modal__form { gap: 11px; }
+
+
+.wtt-bar { display: none; }
+
 /* ------------------------------ Dải số liệu ------------------------------ */
 .wtt-stats {
   padding: 64px 0;
@@ -125,12 +184,30 @@
 
 @media (max-width: 900px) {
   .wtt-hero .container { grid-template-columns: 1fr; gap: 64px; }
-  .wtt-hero__visual { max-width: 440px; margin: 0 auto; }
+  .wtt-hero__visual { width: 100%; max-width: 440px; margin: 0 auto; }
+  .wtt-projects__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wtt-features-grid { grid-template-columns: repeat(2, 1fr); }
   .wtt-stats__grid { grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
 }
 
 @media (max-width: 700px) {
+  .wtt-projects { padding: 64px 0; }
+  .wtt-projects__grid { grid-template-columns: 1fr; }
+  .wtt-cta-row .btn { width: 100%; }
+  .wtt-quick .modal__form input[type="tel"] { flex-basis: 100%; }
+  .wtt-quick .modal__form .btn { width: 100%; }
+  .wtt-page { padding-bottom: 68px; }
+  .wtt-page .contact-float { display: none; }
+  .wtt-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+    display: grid; grid-template-columns: 1fr 1fr 2.2fr; gap: 8px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #fff; border-top: 1px solid var(--line);
+  }
+  .wtt-bar__item, .wtt-bar__cta { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 12px; }
+  .wtt-bar__item { flex-direction: column; gap: 2px; font-size: 11.5px; font-weight: 700; background: var(--bg-alt); color: var(--ink); }
+  .wtt-bar__item svg { width: 20px; height: 20px; color: var(--green-dark); }
+  .wtt-bar__cta { border: 0; font-size: 14.5px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-deep) 100%); }
   .wtt-hero { padding: 40px 0 72px; }
   .wtt-hero__copy h1 { font-size: 28px; }
   .wtt-hero__float { padding: 10px 12px; gap: 8px; }

@@ -37,7 +37,7 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css?v=20261128a">
 <link rel="stylesheet" href="/css/style.css?v=20261128a">
-<link rel="stylesheet" href="/css/cai-tao-website.css?v=20261128a">
+<link rel="stylesheet" href="/css/cai-tao-website.css?v=20261203a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,6 +73,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Muốn được đánh giá website thì tôi cần gửi gì?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bạn chỉ cần để lại số điện thoại hoặc Zalo, kèm link website hiện tại nếu tiện. Tư vấn viên xem trực tiếp website rồi mới báo giá cho đúng. Buổi đánh giá này miễn phí."
+          }
+        },
         {
           "@type": "Question",
           "name": "Cải tạo website có bị mất dữ liệu hoặc bài viết cũ không?",
@@ -159,7 +167,7 @@
 }
 </script>
 </head>
-<body>
+<body class="ct-page">
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-header">
@@ -291,12 +299,20 @@
       <h1>Cải tạo website cũ, diện mạo mới</h1>
       <p class="section-desc">Giữ nguyên dữ liệu và thứ hạng SEO đã gây dựng, thay áo hoàn toàn cho website, nhanh hơn, đẹp hơn, chuẩn SEO hơn. Không cần làm lại từ đầu.</p>
 
-      <div class="ct-hero__actions">
-        <a class="btn btn-primary btn-lg" href="https://zalo.me/84964074043" target="_blank" rel="noopener">
-          Nhận đánh giá miễn phí
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline btn-lg" href="#quy-trinh">Xem quy trình cải tạo</a>
+      <div class="modal ct-quick" data-track-area="form-hero">
+        <div class="modal__body">
+          <form class="modal__form" data-form-action="lp">
+            <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo của bạn" aria-label="Số điện thoại / Zalo của bạn" required>
+            <input type="hidden" name="loai_website" value="Cải tạo website">
+            <button class="btn btn-primary" type="submit">Nhận đánh giá miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="ct-quick__note">Web100 xem website của bạn rồi gọi lại. Hoặc <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">nhắn Zalo ngay</a>.</p>
+        </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
       </div>
 
       <div class="ct-hero__trust">
@@ -483,6 +499,49 @@
   </div>
 </section>
 
+<!-- ============================ DỰ ÁN THẬT ============================ -->
+<section class="ct-projects" id="du-an">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Dự án thật <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h2>Giao diện Web100 đã thiết kế</h2>
+        <p class="section-desc">Ảnh chụp từ website của khách hàng. Chọn phong cách bạn thích cho diện mạo mới của mình.</p>
+      </div>
+    </div>
+    <div class="ct-projects__grid">
+      <a class="ct-project reveal" href="/khach-hang/mvngroup/">
+        <img src="/images/khach-hang/mvngroup-desktop.webp" alt="Giao diện website MVN Group" width="1520" height="824" loading="lazy">
+        <span class="ct-project__body"><strong>MVN Group</strong><span>Kiến trúc &amp; xây dựng, Đà Nẵng</span></span>
+      </a>
+      <a class="ct-project reveal" href="/khach-hang/tretruc/">
+        <img src="/images/khach-hang/tretruc-desktop.webp" alt="Giao diện website Tre Việt Building" width="1520" height="824" loading="lazy">
+        <span class="ct-project__body"><strong>Tre Việt Building</strong><span>Nội thất tre trúc, TP HCM</span></span>
+      </a>
+      <a class="ct-project reveal" href="/khach-hang/dolphinhouse/">
+        <img src="/images/khach-hang/dolphinhouse-desktop.webp" alt="Giao diện website Dolphin House" width="1520" height="824" loading="lazy">
+        <span class="ct-project__body"><strong>Dolphin House</strong><span>Đồ gia dụng, Hà Nội</span></span>
+      </a>
+      <a class="ct-project reveal" href="/khach-hang/tridentdentallab/">
+        <img src="/images/khach-hang/tridentdentallab-desktop.webp" alt="Giao diện website Trident Dental Lab" width="1316" height="713" loading="lazy">
+        <span class="ct-project__body"><strong>Trident Dental Lab</strong><span>Xưởng nha khoa, Úc</span></span>
+      </a>
+      <a class="ct-project reveal" href="/khach-hang/koseinexus/">
+        <img src="/images/khach-hang/koseinexus-desktop.webp" alt="Giao diện website Kosei Nexus" width="1316" height="713" loading="lazy">
+        <span class="ct-project__body"><strong>Kosei Nexus</strong><span>Gia công cơ khí, Nhật Bản</span></span>
+      </a>
+      <a class="ct-project reveal" href="/khach-hang/luatdonghanoi/">
+        <img src="/images/khach-hang/luatdonghanoi-desktop.webp" alt="Giao diện website Luật Đông Hà Nội" width="1316" height="713" loading="lazy">
+        <span class="ct-project__body"><strong>Luật Đông Hà Nội</strong><span>Công ty luật, Hà Nội</span></span>
+      </a>
+    </div>
+    <div class="ct-cta-row">
+      <button class="btn btn-primary btn-lg" type="button" data-open-modal="ct-popup">Đánh giá website của tôi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a class="btn btn-outline btn-lg" href="/khach-hang/">Xem tất cả khách hàng</a>
+    </div>
+  </div>
+</section>
+
 <!-- ============================ QUY TRÌNH ============================ -->
 <section class="process" id="quy-trinh">
   <div class="container">
@@ -629,6 +688,15 @@
     </div>
 
     <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
+          <span>Muốn được đánh giá website thì tôi cần gửi gì?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Bạn chỉ cần để lại số điện thoại hoặc Zalo, kèm link website hiện tại nếu tiện. Tư vấn viên xem trực tiếp website rồi mới báo giá cho đúng. Buổi đánh giá này miễn phí.</p>
+        </div>
+      </div>
       <div class="faq-item reveal">
         <button class="faq-trigger" aria-expanded="false">
           <span>Cải tạo website có bị mất dữ liệu hoặc bài viết cũ không?</span>
@@ -813,6 +881,44 @@
   <a class="contact-float__btn contact-float__zalo" href="https://zalo.me/84964074043" target="_blank" rel="noopener" aria-label="Chat qua Zalo">
   </a>
 </div>
+
+<div class="modal-overlay" id="ct-popup" hidden>
+  <div class="modal ct-form ct-form--popup" role="dialog" aria-modal="true" aria-labelledby="ct-popup-title" data-track-area="form-popup">
+    <button class="modal__close" type="button" data-close-modal aria-label="Đóng">&times;</button>
+    <div class="modal__body">
+      <p class="modal__title" id="ct-popup-title">Nhận đánh giá website miễn phí</p>
+      <p>Web100 xem website của bạn rồi gọi lại trong vài giờ.</p>
+      <form class="modal__form" data-form-action="lp">
+            <label>
+              <span>Số điện thoại / Zalo <b>*</b></span>
+              <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="VD: 0905 123 456" required>
+            </label>
+            <label>
+              <span>Tên của bạn <em>(không bắt buộc)</em></span>
+              <input type="text" name="hoten" autocomplete="name" placeholder="VD: Anh Minh">
+            </label>
+            <label>
+              <span>Link website hiện tại <em>(không bắt buộc)</em></span>
+              <input type="text" name="mota" inputmode="url" autocomplete="url" placeholder="VD: tencongty.vn">
+            </label>
+            <input type="hidden" name="loai_website" value="Cải tạo website">
+            <button class="btn btn-primary btn-lg" type="submit">Nhận đánh giá miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p class="ct-form__privacy">Chỉ dùng để liên hệ tư vấn, không spam. <a href="/chinh-sach-bao-mat-thong-tin/">Chính sách bảo mật</a></p>
+      </form>
+    </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
+  </div>
+</div>
+
+<nav class="ct-bar" data-track-area="sticky-bar" aria-label="Liên hệ nhanh">
+  <a class="ct-bar__item" href="tel:+84964074043"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span>Gọi</span></a>
+  <a class="ct-bar__item" href="https://zalo.me/84964074043" target="_blank" rel="noopener"><img src="/images/zalo.webp" alt="" width="20" height="20"><span>Zalo</span></a>
+  <button class="ct-bar__cta" type="button" data-open-modal="ct-popup">Nhận đánh giá miễn phí</button>
+</nav>
 
 <script src="/js/main.js?v=20261128a"></script>
 </body>

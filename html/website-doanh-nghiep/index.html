@@ -37,7 +37,7 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css?v=20261128a">
 <link rel="stylesheet" href="/css/style.css?v=20261128a">
-<link rel="stylesheet" href="/css/website-doanh-nghiep.css?v=20261128a">
+<link rel="stylesheet" href="/css/website-doanh-nghiep.css?v=20261203a">
 <link rel="stylesheet" href="/css/pricing.css?v=20261128a">
 <script type="application/ld+json">
 {
@@ -99,6 +99,22 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Tôi có phải trả tiền trước khi xem demo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Web100 làm demo trước, bạn xem và ưng ý mới đặt cọc 10%. Phần còn lại thanh toán khi bàn giao website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Từ năm thứ hai phải trả những chi phí nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phí gia hạn hosting 450.000đ/năm và tên miền khoảng 250.000đ – 450.000đ/năm tuỳ đuôi tên miền. Tên miền do bạn trả cho nhà phân phối tên miền."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Website doanh nghiệp khác gì với landing page?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -126,7 +142,7 @@
           "name": "Thời gian hoàn thành một website doanh nghiệp là bao lâu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tuỳ vào số lượng trang và mức độ tuỳ biến, thời gian trung bình từ 2-4 tuần kể từ khi chốt nội dung và thiết kế."
+            "text": "Bản demo giao diện có sau 1–2 ngày. Thông thường website được bàn giao trong 5–7 ngày làm việc kể từ khi chốt nội dung và thiết kế. Website nhiều trang hoặc có tính năng đặc thù, Web100 sẽ báo thời gian cụ thể trước khi làm."
           }
         },
         {
@@ -183,7 +199,7 @@
 }
 </script>
 </head>
-<body>
+<body class="wdn-page">
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-header">
@@ -310,88 +326,43 @@
     <div class="wdn-hero__copy">
       <span class="eyebrow">
         Dịch vụ website doanh nghiệp
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </span>
       <h1>Thiết kế website doanh nghiệp chuyên nghiệp &amp; đáng tin</h1>
-      <p class="section-desc">Truyền tải đúng hình ảnh thương hiệu, xây dựng niềm tin với khách hàng và đối tác ngay từ lần ghé thăm đầu tiên, thiết kế chuyên nghiệp, chuẩn SEO, tải trang nhanh.</p>
+      <p class="section-desc">Xem bản demo giao diện cho doanh nghiệp của bạn trong 1–2 ngày. Ưng ý mới đặt cọc 10%. Trọn gói từ <strong>1.500.000đ</strong>.</p>
 
-      <div class="wdn-hero__actions">
-        <a class="btn btn-primary btn-lg" href="https://zalo.me/84964074043" target="_blank" rel="noopener">
-          Nhận tư vấn miễn phí
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline btn-lg" href="#quy-trinh">Xem quy trình làm việc</a>
+      <div class="modal wdn-quick" data-track-area="form-hero">
+        <div class="modal__body">
+          <form class="modal__form" data-form-action="lp">
+            <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo của bạn" aria-label="Số điện thoại / Zalo của bạn" required>
+            <input type="hidden" name="loai_website" value="Doanh nghiệp">
+            <button class="btn btn-primary" type="submit">Nhận demo miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="wdn-quick__note">Web100 gọi lại trong vài giờ. Hoặc <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">nhắn Zalo ngay</a>.</p>
+        </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
       </div>
 
       <div class="wdn-hero__trust">
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-          Thiết kế chuyên nghiệp, đúng bản sắc thương hiệu
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-          Chuẩn SEO &amp; tốc độ tải nhanh
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 6h6v6"/></svg>
-          Dễ dàng tự quản trị nội dung
-        </span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hơn 100 khách hàng trong năm 2026</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Tặng hosting năm đầu</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hỗ trợ trọn đời miễn phí</span>
       </div>
     </div>
 
     <div class="wdn-hero__visual">
-      <div class="service-visual sv-corporate wdn-hero__frame">
-        <div class="svc-frame">
-          <div class="svc-frame__bar"><span></span><span></span><span></span></div>
-          <div class="svc-frame__body">
-            <div class="svc-navbar">
-              <span class="svc-navbar__brand"><span class="svc-dot"></span><span class="svc-line"></span></span>
-              <span class="svc-navbar__links"><span></span><span></span><span></span></span>
-            </div>
-            <span class="svc-pill" style="width: 38%"></span>
-            <span class="svc-line" style="width: 70%; height: 12px"></span>
-            <span class="svc-line svc-line--soft" style="width: 52%"></span>
-            <span class="svc-cta">
-              <span class="svc-line" style="width: 44px"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-            <div class="svc-feature-row">
-              <div class="svc-feature">
-                <span class="svc-feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
-                <span class="svc-feature__lines">
-                  <span class="svc-line" style="width: 75%"></span>
-                  <span class="svc-line svc-line--soft" style="width: 48%"></span>
-                </span>
-              </div>
-              <div class="svc-feature">
-                <span class="svc-feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7v6c0 5 4 9 9 9s9-4 9-9V7Z"/></svg></span>
-                <span class="svc-feature__lines">
-                  <span class="svc-line" style="width: 68%"></span>
-                  <span class="svc-line svc-line--soft" style="width: 40%"></span>
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
+      <img class="wdn-photo wdn-hero__photo" src="/images/website-doanh-nghiep/hero.webp" alt="Hai người ghi chép và trao đổi bên máy tính xách tay" width="911" height="683" fetchpriority="high">
       <div class="wdn-hero__float wdn-hero__float--a">
-        <span class="wdn-hero__float-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-        </span>
-        <div>
-          <strong>+45%</strong>
-          <span>Thời gian ở lại trang</span>
-        </div>
+        <span class="wdn-hero__float-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><strong>1–2 ngày</strong><span>Có bản demo để xem</span></div>
       </div>
       <div class="wdn-hero__float wdn-hero__float--b">
-        <span class="wdn-hero__float-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 6h6v6"/></svg>
-        </span>
-        <div>
-          <strong>100%</strong>
-          <span>Chuẩn SEO ngay từ nền tảng</span>
-        </div>
+        <span class="wdn-hero__float-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><strong>Ưng ý mới cọc</strong><span>Chỉ 10% sau khi xem demo</span></div>
       </div>
     </div>
   </div>
@@ -465,80 +436,76 @@
       <div>
         <span class="eyebrow">
           Trải nghiệm truy cập
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
         <h2>Thiết kế xây dựng niềm tin ngay từ cái nhìn đầu tiên</h2>
       </div>
     </div>
 
     <div class="service-slide reveal">
-      <div class="service-visual sv-corporate">
-        <div class="svc-frame">
-          <div class="svc-frame__bar"><span></span><span></span><span></span></div>
-          <div class="svc-frame__body">
-            <div class="svc-navbar">
-              <span class="svc-navbar__brand"><span class="svc-dot"></span><span class="svc-line"></span></span>
-              <span class="svc-navbar__links"><span></span><span></span><span></span></span>
-            </div>
-            <span class="svc-pill" style="width:34%"></span>
-            <div class="svc-article-grid">
-              <div class="svc-article-card">
-                <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-                <span class="svc-line" style="width:80%"></span>
-              </div>
-              <div class="svc-article-card">
-                <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-                <span class="svc-line" style="width:65%"></span>
-              </div>
-              <div class="svc-article-card">
-                <span class="svc-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-4-4 3-3-2-5 4"/></svg></span>
-                <span class="svc-line" style="width:72%"></span>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="wdn-devices">
+        <img class="wdn-photo wdn-devices__desktop" src="/images/khach-hang/mvngroup-desktop.webp" alt="Giao diện máy tính của website MVN Group do Web100 thiết kế" width="1520" height="824" loading="lazy">
+        <img class="wdn-devices__mobile" src="/images/khach-hang/mvngroup-mobile.webp" alt="Giao diện điện thoại của website MVN Group" width="400" height="1028" loading="lazy">
       </div>
       <div class="service-copy">
         <h3>Giới thiệu năng lực, dự án và thành tựu nổi bật</h3>
         <p>Bố cục rõ ràng, trực quan giúp khách hàng và đối tác nhanh chóng nắm được thế mạnh và uy tín của doanh nghiệp bạn.</p>
+        <a class="text-link" href="/khach-hang/mvngroup/">Xem dự án MVN Group <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
 
     <div class="service-slide service-slide--reverse reveal">
-      <div class="service-visual sv-corporate">
-        <div class="svc-frame">
-          <div class="svc-frame__bar"><span></span><span></span><span></span></div>
-          <div class="svc-frame__body">
-            <div class="svc-navbar">
-              <span class="svc-navbar__brand"><span class="svc-dot"></span><span class="svc-line"></span></span>
-              <span class="svc-navbar__links"><span></span><span></span><span></span></span>
-            </div>
-            <span class="svc-pill" style="width:30%"></span>
-            <div class="svc-feature-row">
-              <div class="svc-feature">
-                <span class="svc-feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span>
-                <span class="svc-feature__lines">
-                  <span class="svc-line" style="width: 70%"></span>
-                  <span class="svc-line svc-line--soft" style="width: 46%"></span>
-                </span>
-              </div>
-              <div class="svc-feature">
-                <span class="svc-feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10.5a8.5 8.5 0 1 1-4-7.2"/><path d="M21 3v6h-6"/></svg></span>
-                <span class="svc-feature__lines">
-                  <span class="svc-line" style="width: 62%"></span>
-                  <span class="svc-line svc-line--soft" style="width: 38%"></span>
-                </span>
-              </div>
-            </div>
-            <span class="svc-line" style="width: 84%; height: 12px"></span>
-            <span class="svc-line svc-line--soft" style="width: 60%"></span>
-          </div>
-        </div>
+      <div class="service-visual">
+        <img class="wdn-cover" src="/images/website-doanh-nghiep/doi-ngu.webp" alt="Nhóm làm việc cùng máy tính xách tay quanh bàn gỗ" width="911" height="683" loading="lazy">
       </div>
       <div class="service-copy">
         <h3>Đội ngũ, giá trị cốt lõi và câu chuyện thương hiệu</h3>
         <p>Kể đúng câu chuyện doanh nghiệp, con người, giá trị và tầm nhìn, để khách hàng tin tưởng và muốn hợp tác lâu dài.</p>
+        <button class="btn btn-primary" type="button" data-open-modal="wdn-popup">Tư vấn cho doanh nghiệp tôi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ DỰ ÁN THẬT ============================ -->
+<section class="wdn-projects" id="du-an">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Dự án thật <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h2>Website doanh nghiệp Web100 đã làm</h2>
+        <p class="section-desc">Ảnh chụp từ website của khách hàng. Bấm vào để xem chi tiết từng dự án.</p>
+      </div>
+    </div>
+    <div class="wdn-projects__grid">
+      <a class="wdn-project reveal" href="/khach-hang/mvngroup/">
+        <img src="/images/khach-hang/mvngroup-desktop.webp" alt="Giao diện website MVN Group" width="1520" height="824" loading="lazy">
+        <span class="wdn-project__body"><strong>MVN Group</strong><span>Kiến trúc &amp; xây dựng, Đà Nẵng</span></span>
+      </a>
+      <a class="wdn-project reveal" href="/khach-hang/tretruc/">
+        <img src="/images/khach-hang/tretruc-desktop.webp" alt="Giao diện website Tre Việt Building" width="1520" height="824" loading="lazy">
+        <span class="wdn-project__body"><strong>Tre Việt Building</strong><span>Nội thất tre trúc, TP HCM</span></span>
+      </a>
+      <a class="wdn-project reveal" href="/khach-hang/tridentdentallab/">
+        <img src="/images/khach-hang/tridentdentallab-desktop.webp" alt="Giao diện website Trident Dental Lab" width="1316" height="713" loading="lazy">
+        <span class="wdn-project__body"><strong>Trident Dental Lab</strong><span>Xưởng nha khoa, Úc</span></span>
+      </a>
+      <a class="wdn-project reveal" href="/khach-hang/koseinexus/">
+        <img src="/images/khach-hang/koseinexus-desktop.webp" alt="Giao diện website Kosei Nexus" width="1316" height="713" loading="lazy">
+        <span class="wdn-project__body"><strong>Kosei Nexus</strong><span>Gia công cơ khí, Nhật Bản</span></span>
+      </a>
+      <a class="wdn-project reveal" href="/khach-hang/luatdonghanoi/">
+        <img src="/images/khach-hang/luatdonghanoi-desktop.webp" alt="Giao diện website Luật Đông Hà Nội" width="1316" height="713" loading="lazy">
+        <span class="wdn-project__body"><strong>Luật Đông Hà Nội</strong><span>Công ty luật, Hà Nội</span></span>
+      </a>
+      <a class="wdn-project reveal" href="/khach-hang/miraihrvietnam/">
+        <img src="/images/khach-hang/miraihrvietnam-desktop.webp" alt="Giao diện website Mirai HR Việt Nam" width="1316" height="713" loading="lazy">
+        <span class="wdn-project__body"><strong>Mirai HR Việt Nam</strong><span>Nhân sự Việt – Nhật</span></span>
+      </a>
+    </div>
+    <div class="wdn-cta-row">
+      <button class="btn btn-primary btn-lg" type="button" data-open-modal="wdn-popup">Tôi muốn website như vậy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <a class="btn btn-outline btn-lg" href="/khach-hang/">Xem tất cả khách hàng</a>
     </div>
   </div>
 </section>
@@ -774,6 +741,24 @@
     <div class="faq-list">
       <div class="faq-item reveal">
         <button class="faq-trigger" aria-expanded="false">
+          <span>Tôi có phải trả tiền trước khi xem demo không?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Không. Web100 làm demo trước, bạn xem và ưng ý mới đặt cọc 10%. Phần còn lại thanh toán khi bàn giao website.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
+          <span>Từ năm thứ hai phải trả những chi phí nào?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-panel">
+          <p>Phí gia hạn hosting 450.000đ/năm và tên miền khoảng 250.000đ – 450.000đ/năm tuỳ đuôi tên miền. Tên miền do bạn trả cho nhà phân phối tên miền.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-trigger" aria-expanded="false">
           <span>Website doanh nghiệp khác gì với landing page?</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
         </button>
@@ -805,7 +790,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <div class="faq-panel">
-          <p>Tuỳ vào số lượng trang và mức độ tuỳ biến, thời gian trung bình từ 2-4 tuần kể từ khi chốt nội dung và thiết kế.</p>
+          <p>Bản demo giao diện có sau 1–2 ngày. Thông thường website được bàn giao trong 5–7 ngày làm việc kể từ khi chốt nội dung và thiết kế. Website nhiều trang hoặc có tính năng đặc thù, Web100 sẽ báo thời gian cụ thể trước khi làm.</p>
         </div>
       </div>
       <div class="faq-item reveal">
@@ -956,6 +941,53 @@
   <a class="contact-float__btn contact-float__zalo" href="https://zalo.me/84964074043" target="_blank" rel="noopener" aria-label="Chat qua Zalo">
   </a>
 </div>
+
+<div class="modal-overlay" id="wdn-popup" hidden>
+  <div class="modal wdn-form wdn-form--popup" role="dialog" aria-modal="true" aria-labelledby="wdn-popup-title" data-track-area="form-popup">
+    <button class="modal__close" type="button" data-close-modal aria-label="Đóng">&times;</button>
+    <div class="modal__body">
+      <p class="modal__title" id="wdn-popup-title">Đăng ký nhận demo miễn phí</p>
+      <p>Web100 gọi lại trong vài giờ. Ưng demo mới đặt cọc.</p>
+      <form class="modal__form" data-form-action="lp">
+            <label>
+              <span>Số điện thoại / Zalo <b>*</b></span>
+              <input type="tel" name="dienthoai" inputmode="tel" autocomplete="tel" placeholder="VD: 0905 123 456" required>
+            </label>
+            <label>
+              <span>Tên của bạn <em>(không bắt buộc)</em></span>
+              <input type="text" name="hoten" autocomplete="name" placeholder="VD: Anh Minh">
+            </label>
+            <label>
+              <span>Ngành nghề <em>(không bắt buộc)</em></span>
+              <input type="text" name="nganh" autocomplete="off" placeholder="VD: xây dựng, nội thất, nha khoa...">
+            </label>
+            <label>
+              <span>Gói quan tâm</span>
+              <select name="goi_dich_vu">
+                <option value="">Chưa biết, cần tư vấn</option>
+                <option value="Cơ bản 1.500.000đ">Cơ bản 1.500.000đ</option>
+                <option value="Chuyên nghiệp 3.500.000đ">Chuyên nghiệp 3.500.000đ</option>
+                <option value="Cao cấp 7.000.000đ">Cao cấp 7.000.000đ</option>
+              </select>
+            </label>
+            <input type="hidden" name="loai_website" value="Doanh nghiệp">
+            <button class="btn btn-primary btn-lg" type="submit">Nhận demo miễn phí <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p class="wdn-form__privacy">Chỉ dùng để liên hệ tư vấn, không spam. <a href="/chinh-sach-bao-mat-thong-tin/">Chính sách bảo mật</a></p>
+      </form>
+    </div>
+        <div class="modal__done" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Đã gửi yêu cầu!</h4>
+          <p>Web100 sẽ gọi lại cho bạn trong vài giờ. Cần gấp, nhắn <a href="https://zalo.me/84964074043" target="_blank" rel="noopener">Zalo 096.407.4043</a>.</p>
+        </div>
+  </div>
+</div>
+
+<nav class="wdn-bar" data-track-area="sticky-bar" aria-label="Liên hệ nhanh">
+  <a class="wdn-bar__item" href="tel:+84964074043"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span>Gọi</span></a>
+  <a class="wdn-bar__item" href="https://zalo.me/84964074043" target="_blank" rel="noopener"><img src="/images/zalo.webp" alt="" width="20" height="20"><span>Zalo</span></a>
+  <button class="wdn-bar__cta" type="button" data-open-modal="wdn-popup">Nhận demo miễn phí</button>
+</nav>
 
 <script src="/js/main.js?v=20261128a"></script>
 </body>
